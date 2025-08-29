@@ -31,3 +31,13 @@ chmod +x ./batch_normal_A2C_LSTM_CNN_RNN_ARIMA.sh
 chmod +x ./batch_QTMRT_A2C_LSTM_CNN_RNN_ARIMA.sh
 
 ./batch_QTMRT_A2C_LSTM_CNN_RNN_ARIMA.sh
+
+
+# citation
+
+@article{Chenjh2025QTMRL,
+  title={QTMRL: An Agent for Quantitative Trading Decision-Making Based on Multi-Indicator Guided Reinforcement Learning},
+  author={Xiangdong Liu, Jiahao Chen},
+  journal={arXiv preprint arXiv:2508.20467},
+  year={2025}
+}
